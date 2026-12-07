@@ -124,12 +124,12 @@ python scripts/scan_gui.py --webcam                     # live outline on the ca
 
 ## Team
 
+|## Team
+
 | Member | Student ID | Main responsibility |
 |---|---|---|
-| _Name 1_ | _ID_ | Detection: candidate cues, scoring, refinement |
-| _Name 2_ | _ID_ | Perspective warp, enhancement modes, PDF export |
-| _Name 3_ | _ID_ | GUI and command-line apps, webcam mode |
-| _Name 4_ | _ID_ | Datasets, synthetic generator, evaluation, error analysis |
-| _Name 5_ | _ID_ | Report, slides, README |
+| Amal Albaiji | 202201382 | Interactive GUI, manual corner adjustment, webcam mode, command-line tool, and PNG/PDF export. |
+| Sara Alsheikh | 202301364 | Document detection, text-erasing closing, colour cues, candidate scoring, Huber refinement, corner ordering, and perspective correction. |
+| Haya Alessa | 202201232 | Dataset preparation, synthetic data generation, enhancement modes, evaluation scripts, OCR performance, and error analysis. |
 
 Licence: MIT (see `LICENSE`).
