@@ -1,0 +1,9 @@
+# Python packages (Tesseract is a separate program, only needed for the OCR experiment - see README)
+opencv-python>=4.8
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+Pillow>=10.0
+pytesseract>=0.3.10
+pypdf>=3.0
+jupyter>=1.0
