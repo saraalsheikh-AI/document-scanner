@@ -1,9 +1,12 @@
-# Python packages (Tesseract is a separate program, only needed for the OCR experiment - see README)
-opencv-python>=4.8
-numpy>=1.24
-pandas>=2.0
-matplotlib>=3.7
-Pillow>=10.0
-pytesseract>=0.3.10
-pypdf>=3.0
+# Exact versions used to produce the numbers in the report (Python 3.13).
+# requirements.txt (minimum versions) also works; with a different OpenCV version the
+# synthetic-photo numbers can differ in the third decimal, real-photo results do not.
+opencv-python==5.0.0.93
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2
+Pillow==12.3.0
+pytesseract==0.3.13
+pypdf==6.17.0
+pytest==9.1.1
 jupyter>=1.0
